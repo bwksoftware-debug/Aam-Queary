@@ -1,0 +1,5 @@
+{
+  "name": "SearchPulse Realtime",
+  "description": "A real-time dashboard visualizing simulated user search queries, trending topics, and analytical insights powered by Gemini.",
+  "requestFramePermissions": []
+}
